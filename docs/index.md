@@ -10,6 +10,9 @@ hero:
     alt: Evo
   actions:
     - theme: brand
+      text: 反馈前必读
+      link: /community/
+    - theme: alt
       text: 快速上手
       link: /guide/getting-started
     - theme: alt

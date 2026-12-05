@@ -18,6 +18,7 @@ export default defineConfig({
     siteTitle: 'Evo 使用文档',
 
     nav: [
+      { text: '反馈前必读', link: '/community/' },
       { text: '快速上手', link: '/guide/getting-started' },
       { text: '功能指南', link: '/features/matches' },
       { text: '录像与高光', link: '/features/recording' },
@@ -34,6 +35,12 @@ export default defineConfig({
     ],
 
     sidebar: [
+      {
+        text: '社区与反馈',
+        items: [
+          { text: '反馈与社区规范（必读）', link: '/community/' },
+        ],
+      },
       {
         text: '开始使用',
         items: [
